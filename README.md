@@ -1,13 +1,23 @@
-Fish-CNN-Classification
-Projenin Konusu ve Amacı
-Bu proje, derin öğrenme yöntemleri kullanılarak balık ve deniz ürünleri görüntülerinin sınıflandırılması amacıyla geliştirilmiştir.
-Kullanılan Modeller
-- Deep CNN (Convolutional Neural Network)
-- Transfer Learning – MobileNetV2
+# Fish-CNN-Classification
+
+## 1. Projenin Konusu ve Amacı
+
+Bu proje, derin öğrenme yöntemleri kullanılarak balık ve
+deniz ürünleri görüntülerinin sınıflandırılması amacıyla
+geliştirilmiştir.
+
+## 2. Kullanılan Modeller
+
+- Deep CNN
+- Transfer Learning - MobileNetV2
 - LSTM (Long Short-Term Memory)
 - VAE (Variational Autoencoder)
-İlk üç model sınıflandırma, VAE modeli ise görüntülerin yeniden oluşturulması amacıyla kullanılmıştır.
-Veri Seti ve Sınıflar
+
+İlk üç model sınıflandırma, VAE modeli ise görüntülerin
+yeniden oluşturulması amacıyla kullanılmıştır.
+
+## 3. Veri Seti ve Sınıflar
+
 - Black Sea Sprat
 - Gilt Head Bream
 - Horse Mackerel
@@ -17,34 +27,60 @@ Veri Seti ve Sınıflar
 - Shrimp
 - Striped Red Mullet
 - Trout
-Kullanılan Teknolojiler
-Python, TensorFlow, Keras, NumPy, Pillow, Google Colab, Streamlit, Docker ve GitHub.
-Proje Dosyaları
-Dosya	Açıklama
-app.py	Streamlit uygulaması
-requirements.txt	Gerekli Python kütüphaneleri
-class_names.json	Sınıf isimleri
-fish_deep_model.keras	Deep CNN modeli
-fish_transfer_model.keras	MobileNetV2 modeli
-fish_lstm_model.keras	LSTM modeli
-fish_vae_model.keras	VAE modeli
-README.md	Proje açıklaması
 
-Uygulamanın Yerel Ortamda Çalıştırılması
-pip install -r requirements.txt
-streamlit run app.py
-Uygulamanın Yayınlanma Durumu
-Eğitilen modeller kaydedilmiş, Streamlit uygulama kodu hazırlanmış ve proje dosyaları GitHub ortamına yüklenmiştir.
+## 4. Kullanılan Teknolojiler
 
-Hugging Face üzerinde Docker tabanlı yayınlama denenmiş ancak hesapta ücretli abonelik gereksinimiyle karşılaşılmıştır.
-
-Alternatif olarak Streamlit Community Cloud kullanılmış, ancak bağımlılıkların kurulumu sırasında hata alınmıştır. Bu nedenle uygulamanın çevrimiçi yayınlanması tamamlanamamıştır. Yerel uygulamanın uçtan uca çalışması ayrıca doğrulanmalıdır.
-Kaynaklar
-- Keras Applications
+- Python
 - TensorFlow
+- Keras
+- NumPy
+- Pillow
+- Google Colab
 - Streamlit
-  
-Hazırlayan
-Fatma Kuşçu Koç
+- Docker
+- GitHub
 
-2026
+## 5. Proje Dosyaları
+
+| Dosya | Açıklama |
+|---|---|
+| app.py | Streamlit uygulaması |
+| requirements.txt | Gerekli kütüphaneler |
+| class_names.json | Sınıf isimleri |
+| fish_deep_model.keras | Deep CNN modeli |
+| fish_transfer_model.keras | MobileNetV2 modeli |
+| fish_lstm_model.keras | LSTM modeli |
+| fish_vae_model.keras | VAE modeli |
+| README.md | Proje açıklaması |
+
+## 6. Yerel Ortamda Çalıştırma
+
+    pip install -r requirements.txt
+    streamlit run app.py
+
+## 7. Uygulamanın Yayınlanma Durumu
+
+Eğitilen modeller kaydedilmiş, Streamlit uygulama kodu
+hazırlanmış ve proje dosyaları GitHub ortamına yüklenmiştir.
+
+Hugging Face üzerinde Docker tabanlı yayınlama denenmiş
+ancak ücretli abonelik gereksinimiyle karşılaşılmıştır.
+
+Alternatif olarak Streamlit Community Cloud kullanılmış,
+ancak bağımlılıkların kurulumu sırasında hata alınmıştır.
+
+Bu nedenle uygulamanın çevrimiçi yayınlanması
+tamamlanamamıştır. Yerel uygulamanın uçtan uca çalışması
+ayrıca doğrulanmalıdır.
+
+## 8. Kaynaklar
+
+- [Keras Applications](https://keras.io/api/applications/)
+- [TensorFlow](https://www.tensorflow.org/)
+- [Streamlit](https://docs.streamlit.io/)
+
+---
+
+**Hazırlayan:** Fatma Kuşçu Koç
+
+**Yıl:** 2026
